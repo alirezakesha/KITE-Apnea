@@ -1,0 +1,6 @@
+patient_id,true_label,predicted_label,n_segments,correct
+03_DSCF0020,Severe,No sleep apnea,5,False
+04_DSCF0012,Mild & Moderate,Mild & Moderate,5,True
+EQ_OSA_054,Severe,Mild & Moderate,26,False
+VS_OSA_010,No sleep apnea,Severe,42,False
+VS_OSA_014,No sleep apnea,Severe,42,False

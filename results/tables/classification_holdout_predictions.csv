@@ -1,0 +1,121 @@
+wav_name,patient_id,y,y_name,condition,severity,token,y_pred,y_pred_name
+VS_OSA_010_000_see-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f,2,Severe
+VS_OSA_010_001_see-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f,2,Severe
+VS_OSA_010_002_soo-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f,2,Severe
+VS_OSA_010_003_soo-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f,2,Severe
+VS_OSA_010_004_saah-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f,2,Severe
+VS_OSA_010_005_saah-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f,2,Severe
+VS_OSA_010_006_seht-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f,2,Severe
+VS_OSA_010_007_seht-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f,2,Severe
+VS_OSA_010_008_sooh-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f,2,Severe
+VS_OSA_010_009_sooh-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f,2,Severe
+VS_OSA_010_010_enn-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f,2,Severe
+VS_OSA_010_011_enn-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f,2,Severe
+VS_OSA_010_012_emm-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f,2,Severe
+VS_OSA_010_013_emm-f.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f,2,Severe
+VS_OSA_010_014_see-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r,2,Severe
+VS_OSA_010_015_see-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r,2,Severe
+VS_OSA_010_016_soo-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r,2,Severe
+VS_OSA_010_017_soo-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r,2,Severe
+VS_OSA_010_018_saah-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r,2,Severe
+VS_OSA_010_019_saah-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r,2,Severe
+VS_OSA_010_020_seht-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r,2,Severe
+VS_OSA_010_021_seht-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r,2,Severe
+VS_OSA_010_022_sooh-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r,2,Severe
+VS_OSA_010_023_sooh-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r,2,Severe
+VS_OSA_010_024_emm-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r,2,Severe
+VS_OSA_010_025_emm-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r,2,Severe
+VS_OSA_010_026_enn-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r,2,Severe
+VS_OSA_010_027_enn-r.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r,2,Severe
+VS_OSA_010_028_see-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l,2,Severe
+VS_OSA_010_029_see-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l,2,Severe
+VS_OSA_010_030_soo-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l,2,Severe
+VS_OSA_010_031_soo-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l,2,Severe
+VS_OSA_010_032_saah-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l,2,Severe
+VS_OSA_010_033_saah-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l,2,Severe
+VS_OSA_010_034_seht-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l,2,Severe
+VS_OSA_010_035_seht-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l,2,Severe
+VS_OSA_010_036_sooh-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l,2,Severe
+VS_OSA_010_037_sooh-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l,2,Severe
+VS_OSA_010_038_emm-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l,2,Severe
+VS_OSA_010_039_emm-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l,2,Severe
+VS_OSA_010_040_enn-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l,2,Severe
+VS_OSA_010_041_enn-l.wav,VS_OSA_010,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l,2,Severe
+VS_OSA_014_000_see-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f,0,No sleep apnea
+VS_OSA_014_001_see-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f,1,Mild & Moderate
+VS_OSA_014_002_soo-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f,0,No sleep apnea
+VS_OSA_014_003_soo-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f,0,No sleep apnea
+VS_OSA_014_004_saah-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f,0,No sleep apnea
+VS_OSA_014_005_saah-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f,0,No sleep apnea
+VS_OSA_014_006_seht-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f,0,No sleep apnea
+VS_OSA_014_007_seht-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f,0,No sleep apnea
+VS_OSA_014_008_sooh-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f,2,Severe
+VS_OSA_014_009_sooh-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f,2,Severe
+VS_OSA_014_010_enn-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f,2,Severe
+VS_OSA_014_011_enn-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f,2,Severe
+VS_OSA_014_012_emm-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f,2,Severe
+VS_OSA_014_013_emm-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f,2,Severe
+VS_OSA_014_014_see-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r,2,Severe
+VS_OSA_014_015_see-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r,2,Severe
+VS_OSA_014_016_soo-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r,2,Severe
+VS_OSA_014_017_soo-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r,2,Severe
+VS_OSA_014_018_saah-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah-f,2,Severe
+VS_OSA_014_019_saah-f.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f,2,Severe
+VS_OSA_014_020_seht-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r,2,Severe
+VS_OSA_014_021_seht-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r,2,Severe
+VS_OSA_014_022_sooh-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r,2,Severe
+VS_OSA_014_023_sooh-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r,2,Severe
+VS_OSA_014_024_enn-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r,2,Severe
+VS_OSA_014_025_enn-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r,2,Severe
+VS_OSA_014_026_emm-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r,2,Severe
+VS_OSA_014_027_emm-r.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r,2,Severe
+VS_OSA_014_028_see-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l,2,Severe
+VS_OSA_014_029_see-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l,2,Severe
+VS_OSA_014_030_soo-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l,2,Severe
+VS_OSA_014_031_soo-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l,2,Severe
+VS_OSA_014_032_saah-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l,2,Severe
+VS_OSA_014_033_saah-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l,2,Severe
+VS_OSA_014_034_seht-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l,2,Severe
+VS_OSA_014_035_seht-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l,2,Severe
+VS_OSA_014_036_sooh-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l,2,Severe
+VS_OSA_014_037_sooh-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l,2,Severe
+VS_OSA_014_038_enn-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l,2,Severe
+VS_OSA_014_039_enn-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l,2,Severe
+VS_OSA_014_040_emm-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l,2,Severe
+VS_OSA_014_041_emm-l.wav,VS_OSA_014,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l,2,Severe
+04_DSCF0012_000_see-f.wav,04_DSCF0012,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f,1,Mild & Moderate
+04_DSCF0012_001_soo-f.wav,04_DSCF0012,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f,2,Severe
+04_DSCF0012_002_saah-f.wav,04_DSCF0012,1,Mild & Moderate,noisy,Mild & Moderate,/saah/-f,0,No sleep apnea
+04_DSCF0012_003_seht-f.wav,04_DSCF0012,1,Mild & Moderate,noisy,Mild & Moderate,/seht/-f,2,Severe
+04_DSCF0012_004_sooh-f.wav,04_DSCF0012,1,Mild & Moderate,noisy,Mild & Moderate,/sooh/-f,1,Mild & Moderate
+03_DSCF0020_000_see-f.wav,03_DSCF0020,2,Severe,noisy,Severe,/see/-f,0,No sleep apnea
+03_DSCF0020_001_soo-f.wav,03_DSCF0020,2,Severe,noisy,Severe,/soo/-f,0,No sleep apnea
+03_DSCF0020_002_saah-f.wav,03_DSCF0020,2,Severe,noisy,Severe,/saah/-f,0,No sleep apnea
+03_DSCF0020_003_seht-f.wav,03_DSCF0020,2,Severe,noisy,Severe,/seht/-f,0,No sleep apnea
+03_DSCF0020_004_sooh-f.wav,03_DSCF0020,2,Severe,noisy,Severe,/sooh/-f,0,No sleep apnea
+EQ_OSA_054_000_see-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/see/-f,1,Mild & Moderate
+EQ_OSA_054_001_see-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/see/-f,1,Mild & Moderate
+EQ_OSA_054_002_soo-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/soo/-f,1,Mild & Moderate
+EQ_OSA_054_003_soo-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/soo/-f,1,Mild & Moderate
+EQ_OSA_054_004_sahh-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/sahh/-f,1,Mild & Moderate
+EQ_OSA_054_005_sahh-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/sahh/-f,1,Mild & Moderate
+EQ_OSA_054_006_set-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/set/-f,1,Mild & Moderate
+EQ_OSA_054_007_set-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/set/-f,1,Mild & Moderate
+EQ_OSA_054_008_so-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/so/-f,1,Mild & Moderate
+EQ_OSA_054_009_so-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/so/-f,1,Mild & Moderate
+EQ_OSA_054_010_n-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/n/-f,1,Mild & Moderate
+EQ_OSA_054_011_n-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/n/-f,1,Mild & Moderate
+EQ_OSA_054_012_m-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/m/-f,1,Mild & Moderate
+EQ_OSA_054_013_m-f.wav,EQ_OSA_054,2,Severe,noisy,Severe,/m/-f,1,Mild & Moderate
+EQ_OSA_054_015_see-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/see/-s,1,Mild & Moderate
+EQ_OSA_054_016_see-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/see/-s,1,Mild & Moderate
+EQ_OSA_054_017_soo-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/soo/-s,1,Mild & Moderate
+EQ_OSA_054_018_soo-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/soo/-s,1,Mild & Moderate
+EQ_OSA_054_019_sahh-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/sahh/-s,1,Mild & Moderate
+EQ_OSA_054_020_sahh-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/sahh/-s,1,Mild & Moderate
+EQ_OSA_054_021_set-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/set/-s,1,Mild & Moderate
+EQ_OSA_054_022_set-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/set/-s,1,Mild & Moderate
+EQ_OSA_054_023_so-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/so/-s,1,Mild & Moderate
+EQ_OSA_054_024_n-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/n/-s,1,Mild & Moderate
+EQ_OSA_054_025_m-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/m/-s,1,Mild & Moderate
+EQ_OSA_054_026_m-s.wav,EQ_OSA_054,2,Severe,noisy,Severe,/m/-s,1,Mild & Moderate

@@ -1,0 +1,490 @@
+wav_name,y,y_name,condition,severity,token
+VS_OSA_002_000_see-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/see/-f
+VS_OSA_002_001_see-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/see/-f
+VS_OSA_002_002_saah-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/saah/-f
+VS_OSA_002_003_saah-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/saah/-f
+VS_OSA_002_004_soo-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/soo/-f
+VS_OSA_002_005_soo-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/soo/-f
+VS_OSA_002_006_seht-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/seht/-f
+VS_OSA_002_007_seht-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/seht/-f
+VS_OSA_002_008_sooh-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/sooh/-f
+VS_OSA_002_009_sooh-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/sooh/-f
+VS_OSA_002_010_enn-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/enn/-f
+VS_OSA_002_011_enn-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/enn/-f
+VS_OSA_002_012_emm-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/emm/-f
+VS_OSA_002_013_emm-f.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/emm/-f
+VS_OSA_002_014_see-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/see/-r
+VS_OSA_002_015_see-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/see/-r
+VS_OSA_002_016_saah-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/saah/-r
+VS_OSA_002_017_saah-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/saah/-r
+VS_OSA_002_018_soo-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/soo/-r
+VS_OSA_002_019_soo-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/soo/-r
+VS_OSA_002_020_seht-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/seht/-r
+VS_OSA_002_021_seht-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/seht/-r
+VS_OSA_002_022_sooh-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/sooh/-r
+VS_OSA_002_023_sooh-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/sooh/-r
+VS_OSA_002_024_enn-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/enn/-r
+VS_OSA_002_025_enn-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/enn/-r
+VS_OSA_002_026_emm-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/emm/-r
+VS_OSA_002_027_emm-r.wav,1,Mild & Moderate,less_noisy,Mild & Moderate,/emm/-r
+VS_OSA_010_000_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_010_001_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_010_002_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_010_003_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_010_004_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_010_005_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_010_006_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_010_007_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_010_008_sooh-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f
+VS_OSA_010_009_sooh-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f
+VS_OSA_010_010_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_010_011_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_010_012_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_010_013_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_010_014_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_010_015_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_010_016_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_010_017_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_010_018_saah-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r
+VS_OSA_010_019_saah-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r
+VS_OSA_010_020_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_010_021_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_010_022_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_010_023_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_010_024_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_010_025_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_010_026_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_010_027_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_010_028_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_010_029_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_010_030_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_010_031_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_010_032_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_010_033_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_010_034_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_010_035_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_010_036_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_010_037_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_010_038_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_010_039_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_010_040_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_010_041_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_014_000_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_014_001_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_014_002_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_014_003_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_014_004_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_014_005_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_014_006_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_014_007_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_014_008_sooh-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f
+VS_OSA_014_009_sooh-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f
+VS_OSA_014_010_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_014_011_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_014_012_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_014_013_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_014_014_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_014_015_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_014_016_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_014_017_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_014_018_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah-f
+VS_OSA_014_019_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_014_020_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_014_021_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_014_022_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_014_023_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_014_024_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_014_025_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_014_026_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_014_027_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_014_028_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_014_029_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_014_030_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_014_031_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_014_032_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_014_033_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_014_034_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_014_035_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_014_036_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_014_037_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_014_038_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_014_039_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_014_040_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_014_041_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_019_000_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_019_001_see-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-f
+VS_OSA_019_002_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_019_003_soo-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-f
+VS_OSA_019_004_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_019_005_saah-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-f
+VS_OSA_019_006_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_019_007_seht-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-f
+VS_OSA_019_008_sooh.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh
+VS_OSA_019_009_sooh-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-f
+VS_OSA_019_010_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_019_011_enn-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-f
+VS_OSA_019_012_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_019_013_emm-f.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-f
+VS_OSA_019_014_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_019_015_see-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-l
+VS_OSA_019_016_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_019_017_soo-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-l
+VS_OSA_019_018_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_019_019_saah-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-l
+VS_OSA_019_020_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_019_021_seht-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-l
+VS_OSA_019_022_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_019_023_sooh-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-l
+VS_OSA_019_024_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_019_025_enn-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-l
+VS_OSA_019_026_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_019_027_emm-l.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-l
+VS_OSA_019_028_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_019_029_see-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-r
+VS_OSA_019_030_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_019_031_soo-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-r
+VS_OSA_019_032_saah-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r
+VS_OSA_019_033_saah-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-r
+VS_OSA_019_034_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_019_035_seht-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-r
+VS_OSA_019_036_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_019_037_sooh-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-r
+VS_OSA_019_038_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_019_039_enn-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-r
+VS_OSA_019_040_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_019_041_emm-r.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-r
+VS_OSA_019_042_see-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-u
+VS_OSA_019_043_see-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/see/-u
+VS_OSA_019_044_soo-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-u
+VS_OSA_019_045_soo-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/soo/-u
+VS_OSA_019_046_saah-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-u
+VS_OSA_019_047_saah-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/saah/-u
+VS_OSA_019_048_seht-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-u
+VS_OSA_019_049_seht-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/seht/-u
+VS_OSA_019_050_sooh-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-u
+VS_OSA_019_051_sooh-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/sooh/-u
+VS_OSA_019_052_enn-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-u
+VS_OSA_019_053_enn-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/enn/-u
+VS_OSA_019_054_emm-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-u
+VS_OSA_019_055_emm-u.wav,0,No sleep apnea,less_noisy,No sleep apnea,/emm/-u
+VS_OSA_013_000_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_013_001_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_013_002_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_013_003_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_013_004_saah-f.wav,2,Severe,less_noisy,Severe,/saah/-f
+VS_OSA_013_005_saah-f.wav,2,Severe,less_noisy,Severe,/saah/-f
+VS_OSA_013_006_seht-f.wav,2,Severe,less_noisy,Severe,/seht/-f
+VS_OSA_013_007_seht-f.wav,2,Severe,less_noisy,Severe,/seht/-f
+VS_OSA_013_008_sooh-f.wav,2,Severe,less_noisy,Severe,/sooh/-f
+VS_OSA_013_009_sooh-f.wav,2,Severe,less_noisy,Severe,/sooh/-f
+VS_OSA_013_010_enn-f.wav,2,Severe,less_noisy,Severe,/enn/-f
+VS_OSA_013_011_enn-f.wav,2,Severe,less_noisy,Severe,/enn/-f
+VS_OSA_013_012_emm-f.wav,2,Severe,less_noisy,Severe,/emm/-f
+VS_OSA_013_013_emm-f.wav,2,Severe,less_noisy,Severe,/emm/-f
+VS_OSA_013_014_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_013_015_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_013_016_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_013_017_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_013_018_saah-r.wav,2,Severe,less_noisy,Severe,/saah/-r
+VS_OSA_013_019_saah-r.wav,2,Severe,less_noisy,Severe,/saah/-r
+VS_OSA_013_020_seht-r.wav,2,Severe,less_noisy,Severe,/seht/-r
+VS_OSA_013_021_seht-r.wav,2,Severe,less_noisy,Severe,/seht/-r
+VS_OSA_013_022_sooh-r.wav,2,Severe,less_noisy,Severe,/sooh/-r
+VS_OSA_013_023_sooh-r.wav,2,Severe,less_noisy,Severe,/sooh/-r
+VS_OSA_013_024_enn-r.wav,2,Severe,less_noisy,Severe,/enn/-r
+VS_OSA_013_025_enn-r.wav,2,Severe,less_noisy,Severe,/enn/-r
+VS_OSA_013_026_emm-r.wav,2,Severe,less_noisy,Severe,/emm/-r
+VS_OSA_013_027_emm-r.wav,2,Severe,less_noisy,Severe,/emm/-r
+VS_OSA_013_028_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_013_029_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_013_030_soo-l.wav,2,Severe,less_noisy,Severe,/soo/-l
+VS_OSA_013_031_soo-l.wav,2,Severe,less_noisy,Severe,/soo/-l
+VS_OSA_013_032_saah-l.wav,2,Severe,less_noisy,Severe,/saah/-l
+VS_OSA_013_033_saah-l.wav,2,Severe,less_noisy,Severe,/saah//-l
+VS_OSA_013_034_seht-l.wav,2,Severe,less_noisy,Severe,/seht/-l
+VS_OSA_013_035_seht-l.wav,2,Severe,less_noisy,Severe,/seht/-l
+VS_OSA_013_036_sooh-l.wav,2,Severe,less_noisy,Severe,/sooh/-l
+VS_OSA_013_037_sooh-l.wav,2,Severe,less_noisy,Severe,/sooh/-l
+VS_OSA_013_038_enn-l.wav,2,Severe,less_noisy,Severe,/enn/-l
+VS_OSA_013_039_enn-l.wav,2,Severe,less_noisy,Severe,/enn/-l
+VS_OSA_013_040_emm-l.wav,2,Severe,less_noisy,Severe,/emm/-l
+VS_OSA_013_041_emm-l.wav,2,Severe,less_noisy,Severe,/emm/-l
+VS_OSA_034_000_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_034_001_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_034_002_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_034_003_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_034_004_sahh-f.wav,2,Severe,less_noisy,Severe,/sahh/-f
+VS_OSA_034_005_sahh-f.wav,2,Severe,less_noisy,Severe,/sahh/-f
+VS_OSA_034_006_set-f.wav,2,Severe,less_noisy,Severe,/set/-f
+VS_OSA_034_007_set-f.wav,2,Severe,less_noisy,Severe,/set/-f
+VS_OSA_034_008_so-f.wav,2,Severe,less_noisy,Severe,/so/-f
+VS_OSA_034_009_so-f.wav,2,Severe,less_noisy,Severe,/so/-f
+VS_OSA_034_010_n-f.wav,2,Severe,less_noisy,Severe,/n/-f
+VS_OSA_034_011_n-f.wav,2,Severe,less_noisy,Severe,/n/-f
+VS_OSA_034_012_m-f.wav,2,Severe,less_noisy,Severe,/m/-f
+VS_OSA_034_013_m-f.wav,2,Severe,less_noisy,Severe,/m/-f
+VS_OSA_034_014_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_034_015_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_034_016_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_034_017_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_034_018_sahh-r.wav,2,Severe,less_noisy,Severe,/sahh/-r
+VS_OSA_034_019_sahh-r.wav,2,Severe,less_noisy,Severe,/sahh/-r
+VS_OSA_034_020_set-r.wav,2,Severe,less_noisy,Severe,/set/-r
+VS_OSA_034_021_set-r.wav,2,Severe,less_noisy,Severe,/set/-r
+VS_OSA_034_022_so-r.wav,2,Severe,less_noisy,Severe,/so/-r
+VS_OSA_034_023_so-r.wav,2,Severe,less_noisy,Severe,/so/-r
+VS_OSA_034_024_n-r.wav,2,Severe,less_noisy,Severe,/n/-r
+VS_OSA_034_025_n-r.wav,2,Severe,less_noisy,Severe,/n/-r
+VS_OSA_034_026_m-r.wav,2,Severe,less_noisy,Severe,/m/-r
+VS_OSA_034_027_m-r.wav,2,Severe,less_noisy,Severe,/m/-r
+VS_OSA_034_028_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_034_029_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_034_030_soo-l.wav,2,Severe,less_noisy,Severe,/soo/-l
+VS_OSA_034_031_soo-l.wav,2,Severe,less_noisy,Severe,/soo/-l
+VS_OSA_034_032_sahh-l.wav,2,Severe,less_noisy,Severe,/sahh/-l
+VS_OSA_034_033_sahh-l.wav,2,Severe,less_noisy,Severe,/sahh/-l
+VS_OSA_034_034_set-l.wav,2,Severe,less_noisy,Severe,/set/-l
+VS_OSA_034_035_set-l.wav,2,Severe,less_noisy,Severe,/set/-l
+VS_OSA_034_036_so-l.wav,2,Severe,less_noisy,Severe,/so/-l
+VS_OSA_034_037_so-l.wav,2,Severe,less_noisy,Severe,/so/-l
+VS_OSA_034_038_n-l.wav,2,Severe,less_noisy,Severe,/n/-l
+VS_OSA_034_039_n-l.wav,2,Severe,less_noisy,Severe,/n/-l
+VS_OSA_034_040_m-l.wav,2,Severe,less_noisy,Severe,/m/-l
+VS_OSA_034_041_m-l.wav,2,Severe,less_noisy,Severe,/m/-l
+VS_OSA_034_042_see-s.wav,2,Severe,less_noisy,Severe,/see/-s
+VS_OSA_034_043_see-s.wav,2,Severe,less_noisy,Severe,/see/-s
+VS_OSA_034_044_soo-s.wav,2,Severe,less_noisy,Severe,/soo/-s
+VS_OSA_034_045_soo-s.wav,2,Severe,less_noisy,Severe,/soo/-s
+VS_OSA_034_046_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_034_047_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_034_048_set-s.wav,2,Severe,less_noisy,Severe,/set/-s
+VS_OSA_034_049_set-s.wav,2,Severe,less_noisy,Severe,/set/-s
+VS_OSA_034_050_so-s.wav,2,Severe,less_noisy,Severe,/so/-s
+VS_OSA_034_051_so-s.wav,2,Severe,less_noisy,Severe,/so/-s
+VS_OSA_034_052_n-s.wav,2,Severe,less_noisy,Severe,/n/-s
+VS_OSA_034_053_n-s.wav,2,Severe,less_noisy,Severe,/n/-s
+VS_OSA_034_054_m-s.wav,2,Severe,less_noisy,Severe,/m/-s
+VS_OSA_034_055_m-s.wav,2,Severe,less_noisy,Severe,/m/-s
+VS_OSA_040_000_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_040_001_see-f.wav,2,Severe,less_noisy,Severe,/see/-f
+VS_OSA_040_002_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_040_003_soo-f.wav,2,Severe,less_noisy,Severe,/soo/-f
+VS_OSA_040_004_sahh-f.wav,2,Severe,less_noisy,Severe,/sahh/-f
+VS_OSA_040_005_sahh-f.wav,2,Severe,less_noisy,Severe,/sahh/-f
+VS_OSA_040_006_set-f.wav,2,Severe,less_noisy,Severe,/set/-f
+VS_OSA_040_007_set-f.wav,2,Severe,less_noisy,Severe,/set/-f
+VS_OSA_040_008_so-f.wav,2,Severe,less_noisy,Severe,/so/-f
+VS_OSA_040_009_so-f.wav,2,Severe,less_noisy,Severe,/so/-f
+VS_OSA_040_010_n-f.wav,2,Severe,less_noisy,Severe,/n/-f
+VS_OSA_040_011_n-f.wav,2,Severe,less_noisy,Severe,/n/-f
+VS_OSA_040_012_m-f.wav,2,Severe,less_noisy,Severe,/m/-f
+VS_OSA_040_013_m-f.wav,2,Severe,less_noisy,Severe,/m/-f
+VS_OSA_040_014_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_040_015_see-r.wav,2,Severe,less_noisy,Severe,/see/-r
+VS_OSA_040_016_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_040_017_soo-r.wav,2,Severe,less_noisy,Severe,/soo/-r
+VS_OSA_040_018_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_040_019_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_040_020_set-r.wav,2,Severe,less_noisy,Severe,/set/-r
+VS_OSA_040_021_set-r.wav,2,Severe,less_noisy,Severe,/set/-r
+VS_OSA_040_022_so-r.wav,2,Severe,less_noisy,Severe,/so/-r
+VS_OSA_040_023_so-r.wav,2,Severe,less_noisy,Severe,/so/-r
+VS_OSA_040_024_n-r.wav,2,Severe,less_noisy,Severe,/n/-r
+VS_OSA_040_025_n-r.wav,2,Severe,less_noisy,Severe,/n/-r
+VS_OSA_040_026_m-r.wav,2,Severe,less_noisy,Severe,/m/-r
+VS_OSA_040_027_m-r.wav,2,Severe,less_noisy,Severe,/m/-r
+VS_OSA_040_028_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_040_029_see-l.wav,2,Severe,less_noisy,Severe,/see/-l
+VS_OSA_040_030_soo-l.wav,2,Severe,less_noisy,Severe,/soo/-l
+VS_OSA_040_031_sahh-l.wav,2,Severe,less_noisy,Severe,/sahh/-l
+VS_OSA_040_032_sahh-l.wav,2,Severe,less_noisy,Severe,/sahh/-l
+VS_OSA_040_033_set-l.wav,2,Severe,less_noisy,Severe,/set/-l
+VS_OSA_040_034_set-l.wav,2,Severe,less_noisy,Severe,/set/-l
+VS_OSA_040_035_so-l.wav,2,Severe,less_noisy,Severe,/so/-l
+VS_OSA_040_036_so-l.wav,2,Severe,less_noisy,Severe,/so/-l
+VS_OSA_040_037_n-l.wav,2,Severe,less_noisy,Severe,/n/-l
+VS_OSA_040_038_n-l.wav,2,Severe,less_noisy,Severe,/n/-l
+VS_OSA_040_039_m-l.wav,2,Severe,less_noisy,Severe,/m/-l
+VS_OSA_040_040_m-l.wav,2,Severe,less_noisy,Severe,/m/-l
+VS_OSA_040_041_see-s.wav,2,Severe,less_noisy,Severe,/see/-s
+VS_OSA_040_042_see-s.wav,2,Severe,less_noisy,Severe,/see/-s
+VS_OSA_040_043_soo-s.wav,2,Severe,less_noisy,Severe,/soo/-s
+VS_OSA_040_044_soo-s.wav,2,Severe,less_noisy,Severe,/soo/-s
+VS_OSA_040_045_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_040_046_sahh-s.wav,2,Severe,less_noisy,Severe,/sahh/-s
+VS_OSA_040_047_set-s.wav,2,Severe,less_noisy,Severe,/set/-s
+VS_OSA_040_048_set-s.wav,2,Severe,less_noisy,Severe,/set/-s
+VS_OSA_040_049_so-s.wav,2,Severe,less_noisy,Severe,/so/-s
+VS_OSA_040_050_so-s.wav,2,Severe,less_noisy,Severe,/so/-s
+VS_OSA_040_051_n-s.wav,2,Severe,less_noisy,Severe,/n/-s
+VS_OSA_040_052_n-s.wav,2,Severe,less_noisy,Severe,/n/-s
+VS_OSA_040_053_m-s.wav,2,Severe,less_noisy,Severe,/m/-s
+VS_OSA_040_054_m-s.wav,2,Severe,less_noisy,Severe,/m/-s
+04_DSCF0012_000_see-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f
+04_DSCF0012_001_soo-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f
+04_DSCF0012_002_saah-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/saah/-f
+04_DSCF0012_003_seht-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/seht/-f
+04_DSCF0012_004_sooh-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sooh/-f
+EQ_OSA_007_000_see-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f
+EQ_OSA_007_001_see-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f
+EQ_OSA_007_002_soo-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f
+EQ_OSA_007_003_soo-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f
+EQ_OSA_007_004_sahh-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-f
+EQ_OSA_007_005_sahh-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-f
+EQ_OSA_007_006_set-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-f
+EQ_OSA_007_007_set-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-f
+EQ_OSA_007_008_so-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-f
+EQ_OSA_007_009_so-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-f
+EQ_OSA_007_010_n-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-f
+EQ_OSA_007_011_n-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-f
+EQ_OSA_007_012_m-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-f
+EQ_OSA_007_013_m-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-f
+EQ_OSA_007_014_see-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-r
+EQ_OSA_007_015_see-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-r
+EQ_OSA_007_016_soo-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-r
+EQ_OSA_007_017_soo-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-r
+EQ_OSA_007_018_sahh-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-r
+EQ_OSA_007_019_sahh-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-r
+EQ_OSA_007_020_set-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-r
+EQ_OSA_007_021_set-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-r
+EQ_OSA_007_022_so-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-r
+EQ_OSA_007_023_so-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-r
+EQ_OSA_007_024_n-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-r
+EQ_OSA_007_025_n-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-r
+EQ_OSA_007_026_m-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-r
+EQ_OSA_007_027_m-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-r
+EQ_OSA_007_028_see-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-l
+EQ_OSA_007_029_see-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-l
+EQ_OSA_007_030_soo-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-l
+EQ_OSA_007_031_soo-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-l
+EQ_OSA_007_032_sahh-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-l
+EQ_OSA_007_033_sahh-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-l
+EQ_OSA_007_034_set-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-l
+EQ_OSA_007_035_set-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-l
+EQ_OSA_007_036_so-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-l
+EQ_OSA_007_037_so-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-l
+EQ_OSA_007_038_n-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-l
+EQ_OSA_007_039_n-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-l
+EQ_OSA_007_040_m-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-l
+EQ_OSA_007_041_m-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-l
+EQ_OSA_007_042_see-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-s
+EQ_OSA_007_043_see-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-s
+EQ_OSA_007_044_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_007_045_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_007_046_sahh-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-s
+EQ_OSA_007_047_sahh-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-s
+EQ_OSA_007_048_set-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-s
+EQ_OSA_007_049_set-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-s
+EQ_OSA_007_050_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_007_051_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_007_052_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_007_053_n-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-s
+EQ_OSA_007_054_n-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-s
+EQ_OSA_007_055_m-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-s
+EQ_OSA_028_000_see-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f
+EQ_OSA_028_001_see-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-f
+EQ_OSA_028_002_sahh-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-f
+EQ_OSA_028_003_sahh-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-f
+EQ_OSA_028_004_soo-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f
+EQ_OSA_028_005_soo-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-f
+EQ_OSA_028_006_set-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-f
+EQ_OSA_028_007_set-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-f
+EQ_OSA_028_008_so-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-f
+EQ_OSA_028_009_so-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-f
+EQ_OSA_028_010_n-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-f
+EQ_OSA_028_011_n-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-f
+EQ_OSA_028_012_m-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-f
+EQ_OSA_028_013_m-f.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-f
+EQ_OSA_028_021_see-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-r
+EQ_OSA_028_022_see-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-r
+EQ_OSA_028_023_sahh-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-r
+EQ_OSA_028_024_sahh-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-r
+EQ_OSA_028_025_soo-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-r
+EQ_OSA_028_026_soo-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-r
+EQ_OSA_028_027_set-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-r
+EQ_OSA_028_028_set-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-r
+EQ_OSA_028_029_so-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-r
+EQ_OSA_028_030_so-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-r
+EQ_OSA_028_031_n-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-r
+EQ_OSA_028_032_n-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-r
+EQ_OSA_028_033_m-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-r
+EQ_OSA_028_034_m-r.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-r
+EQ_OSA_028_042_see-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-l
+EQ_OSA_028_043_see-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-l
+EQ_OSA_028_044_soo-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-l
+EQ_OSA_028_045_soo-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-l
+EQ_OSA_028_046_sahh-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-l
+EQ_OSA_028_047_sahh-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-l
+EQ_OSA_028_048_set-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-l
+EQ_OSA_028_049_set-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-l
+EQ_OSA_028_050_so-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-l
+EQ_OSA_028_051_so-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-l
+EQ_OSA_028_052_n-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-l
+EQ_OSA_028_053_n-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-l
+EQ_OSA_028_054_m-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-l
+EQ_OSA_028_055_m-l.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-l
+EQ_OSA_028_063_see-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-s
+EQ_OSA_028_064_see-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/see/-s
+EQ_OSA_028_065_sahh-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-s
+EQ_OSA_028_066_sahh-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/sahh/-s
+EQ_OSA_028_067_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_028_068_soo-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/soo/-s
+EQ_OSA_028_069_set-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-s
+EQ_OSA_028_070_set-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/set/-s
+EQ_OSA_028_071_so-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-s
+EQ_OSA_028_072_so-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/so/-s
+EQ_OSA_028_073_n-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-s
+EQ_OSA_028_074_n-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/n/-s
+EQ_OSA_028_075_m-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-s
+EQ_OSA_028_076_m-s.wav,1,Mild & Moderate,noisy,Mild & Moderate,/m/-s
+03_DSCF00055_000_see-f.wav,0,No sleep apnea,noisy,No sleep apnea,/see/-f
+03_DSCF00055_001_so-f.wav,0,No sleep apnea,noisy,No sleep apnea,/so/-f
+03_DSCF00055_002_sahh-f.wav,0,No sleep apnea,noisy,No sleep apnea,/sahh/-f
+03_DSCF00055_003_set-f.wav,0,No sleep apnea,noisy,No sleep apnea,/set/-f
+03_DSCF00055_004_soo-f.wav,0,No sleep apnea,noisy,No sleep apnea,/soo/-f
+03_DSCF0016_000_see-f.wav,0,No sleep apnea,noisy,No sleep apnea,/see/-f
+03_DSCF0016_001_soo-f.wav,0,No sleep apnea,noisy,No sleep apnea,/soo/-f
+03_DSCF0016_002_saah-f.wav,0,No sleep apnea,noisy,No sleep apnea,/saah/-f
+03_DSCF0016_003_seht-f.wav,0,No sleep apnea,noisy,No sleep apnea,/seht/-f
+03_DSCF0016_004_soo-f.wav,0,No sleep apnea,noisy,No sleep apnea,/soo/-f
+03_DSCF0028_000_saah-f.wav,0,No sleep apnea,noisy,No sleep apnea,/saah/-f
+03_DSCF0028_001_see-f.wav,0,No sleep apnea,noisy,No sleep apnea,/see/-f
+03_DSCF0028_002_soo-f.wav,0,No sleep apnea,noisy,No sleep apnea,/soo/-f
+03_DSCF0028_003_sooh-f.wav,0,No sleep apnea,noisy,No sleep apnea,/sooh/-f
+03_DSCF0028_004_seht-f.wav,0,No sleep apnea,noisy,No sleep apnea,/seht/-f
+03_DSCF0011_000_see-f.wav,2,Severe,noisy,Severe,/see/-f
+03_DSCF0011_001_soo-f.wav,2,Severe,noisy,Severe,/soo/-f
+03_DSCF0011_002_saah-f.wav,2,Severe,noisy,Severe,/saah/-f
+03_DSCF0011_003_seht-f.wav,2,Severe,noisy,Severe,/seht/-f
+03_DSCF0011_004_sooh-f.wav,2,Severe,noisy,Severe,/sooh/-f
+03_DSCF0020_000_see-f.wav,2,Severe,noisy,Severe,/see/-f
+03_DSCF0020_001_soo-f.wav,2,Severe,noisy,Severe,/soo/-f
+03_DSCF0020_002_saah-f.wav,2,Severe,noisy,Severe,/saah/-f
+03_DSCF0020_003_seht-f.wav,2,Severe,noisy,Severe,/seht/-f
+03_DSCF0020_004_sooh-f.wav,2,Severe,noisy,Severe,/sooh/-f
+EQ_OSA_054_000_see-f.wav,2,Severe,noisy,Severe,/see/-f
+EQ_OSA_054_001_see-f.wav,2,Severe,noisy,Severe,/see/-f
+EQ_OSA_054_002_soo-f.wav,2,Severe,noisy,Severe,/soo/-f
+EQ_OSA_054_003_soo-f.wav,2,Severe,noisy,Severe,/soo/-f
+EQ_OSA_054_004_sahh-f.wav,2,Severe,noisy,Severe,/sahh/-f
+EQ_OSA_054_005_sahh-f.wav,2,Severe,noisy,Severe,/sahh/-f
+EQ_OSA_054_006_set-f.wav,2,Severe,noisy,Severe,/set/-f
+EQ_OSA_054_007_set-f.wav,2,Severe,noisy,Severe,/set/-f
+EQ_OSA_054_008_so-f.wav,2,Severe,noisy,Severe,/so/-f
+EQ_OSA_054_009_so-f.wav,2,Severe,noisy,Severe,/so/-f
+EQ_OSA_054_010_n-f.wav,2,Severe,noisy,Severe,/n/-f
+EQ_OSA_054_011_n-f.wav,2,Severe,noisy,Severe,/n/-f
+EQ_OSA_054_012_m-f.wav,2,Severe,noisy,Severe,/m/-f
+EQ_OSA_054_013_m-f.wav,2,Severe,noisy,Severe,/m/-f
+EQ_OSA_054_015_see-s.wav,2,Severe,noisy,Severe,/see/-s
+EQ_OSA_054_016_see-s.wav,2,Severe,noisy,Severe,/see/-s
+EQ_OSA_054_017_soo-s.wav,2,Severe,noisy,Severe,/soo/-s
+EQ_OSA_054_018_soo-s.wav,2,Severe,noisy,Severe,/soo/-s
+EQ_OSA_054_019_sahh-s.wav,2,Severe,noisy,Severe,/sahh/-s
+EQ_OSA_054_020_sahh-s.wav,2,Severe,noisy,Severe,/sahh/-s
+EQ_OSA_054_021_set-s.wav,2,Severe,noisy,Severe,/set/-s
+EQ_OSA_054_022_set-s.wav,2,Severe,noisy,Severe,/set/-s
+EQ_OSA_054_023_so-s.wav,2,Severe,noisy,Severe,/so/-s
+EQ_OSA_054_024_n-s.wav,2,Severe,noisy,Severe,/n/-s
+EQ_OSA_054_025_m-s.wav,2,Severe,noisy,Severe,/m/-s
+EQ_OSA_054_026_m-s.wav,2,Severe,noisy,Severe,/m/-s

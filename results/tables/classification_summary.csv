@@ -1,0 +1,6 @@
+what,meaning,n_features,n_rows
+X,speech features per segment,60.0,489.0
+Y,OSA severity label (0/1/2),1.0,489.0
+result_segment_accuracy,correct segment predictions / all test segments,,0.075
+result_patient_accuracy,correct patient predictions / all test patients,,0.2
+result_cv_accuracy_mean,average accuracy across patient-safe CV folds,,0.40807617179108635

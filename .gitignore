@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.numba_cache/
+.DS_Store
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+!results/tables/
+!results/tables/*.csv
+.idea/
+.vscode/

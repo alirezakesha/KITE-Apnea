@@ -1,0 +1,2 @@
+split,feature_set,n_features,n_train_patients,n_test_patients,n_train_segments,n_test_segments,segment_accuracy,segment_macro_f1,segment_weighted_f1,patient_accuracy
+holdout,reduced_osa,60,11,5,369,120,0.075,0.08732565191024862,0.10593288861936527,0.2
